@@ -1,0 +1,216 @@
+/* Studio Ghibli inspired palette: warm parchment, sage forest, sky blue, terracotta */
+:root {
+    --bg-parchment: #f4f0e6;
+    --card-cream: #fdfbf6;
+    --ink-dark: #2f3b32;
+    --muted-ink: #5d6b60;
+    --forest-sage: #5a7d65;
+    --forest-deep: #415e4a;
+    --sky-breeze: #7ba3b8;
+    --terracotta: #c97a63;
+    --border-soft: #dcd4c3;
+    --correct-bg: #e3f1e6;
+    --correct-text: #2c663b;
+    --wrong-bg: #fae6e1;
+    --wrong-text: #9e3b28;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-parchment);
+    color: var(--ink-dark);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header styling */
+.site-header {
+    background: linear-gradient(135deg, var(--forest-sage), var(--sky-breeze));
+    color: #ffffff;
+    text-align: center;
+    padding: 32px 20px;
+    border-bottom: 4px solid var(--forest-deep);
+}
+
+.site-header h1 {
+    margin: 0 0 8px;
+    font-size: 2rem;
+    letter-spacing: 0.5px;
+}
+
+.site-header p {
+    margin: 0 auto 18px;
+    max-width: 600px;
+    font-size: 1rem;
+}
+
+/* Main quiz layout */
+.quiz-wrapper {
+    width: 100%;
+    max-width: 720px;
+    margin: 28px auto;
+    padding: 0 18px;
+    flex: 1;
+}
+
+.card {
+    background-color: var(--card-cream);
+    border: 1px solid var(--border-soft);
+    border-radius: 16px;
+    padding: 22px 24px;
+    margin-bottom: 18px;
+    box-shadow: 0 6px 18px rgba(47, 59, 50, 0.07);
+}
+
+/* Timer & progress bar */
+.meta-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+    font-weight: 600;
+    color: var(--muted-ink);
+}
+
+.timer-badge {
+    background-color: #eef4f7;
+    color: #365f75;
+    border: 1px solid var(--sky-breeze);
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.95rem;
+}
+
+.timer-badge.urgent {
+    background-color: var(--wrong-bg);
+    color: var(--wrong-text);
+    border-color: var(--terracotta);
+}
+
+#questionText {
+    margin: 0 0 18px;
+    font-size: 1.3rem;
+    color: var(--ink-dark);
+}
+
+/* Answer options */
+.options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.option-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background-color: #ffffff;
+    border: 2px solid var(--border-soft);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.option-label:hover {
+    background-color: #f2f7f3;
+    border-color: var(--forest-sage);
+    transform: translateX(3px);
+}
+
+.option-label input[type="radio"] {
+    accent-color: var(--forest-sage);
+    transform: scale(1.15);
+    cursor: pointer;
+}
+
+/* Feedback section */
+.feedback-section {
+    padding: 16px 22px;
+}
+
+.feedback-text {
+    margin: 0;
+    font-weight: 600;
+    color: var(--muted-ink);
+}
+
+.feedback-correct {
+    color: var(--correct-text);
+    background-color: var(--correct-bg);
+    padding: 10px 14px;
+    border-radius: 10px;
+}
+
+.feedback-wrong {
+    color: var(--wrong-text);
+    background-color: var(--wrong-bg);
+    padding: 10px 14px;
+    border-radius: 10px;
+}
+
+/* Buttons & hover effects */
+.controls-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+button {
+    background-color: var(--forest-sage);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease, opacity 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+    background-color: var(--forest-deep);
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+#nextBtn {
+    background-color: var(--sky-breeze);
+}
+
+#nextBtn:hover:not(:disabled) {
+    background-color: #5b859c;
+}
+
+/* Footer styling */
+.site-footer {
+    background-color: #e9e3d5;
+    border-top: 1px solid var(--border-soft);
+    text-align: center;
+    padding: 18px 16px;
+    color: var(--ink-dark);
+}
+
+#scoreDisplay {
+    margin: 0 0 4px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--forest-deep);
+}
+
+.copyright {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--muted-ink);
+}

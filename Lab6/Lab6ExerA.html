@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock, Paper, Scissors - Studio Edition</title>
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section: Game title and short instruction -->
+    <header>
+        <h1>🍃 Rock, Paper, Scissors</h1>
+        <p>Enter your name, click Start Game, then choose Rock, Paper or Scissors.</p>
+    </header>
+
+    <main class="container">
+        <!-- Player Section: Name input and Start Game button -->
+        <section class="card player-section">
+            <label for="playerName">Your Name:</label>
+            <input type="text" id="playerName" placeholder="e.g., Chihiro">
+            <button onclick="startGame()">Start Game</button>
+            <p id="welcomeMsg"></p>
+        </section>
+
+        <!-- Game Section: Choice buttons and player/computer images -->
+        <section class="card game-section">
+            <div class="choices">
+                <button onclick="playRound('rock')">🪨 Rock</button>
+                <button onclick="playRound('paper')">📜 Paper</button>
+                <button onclick="playRound('scissors')">✂️ Scissors</button>
+            </div>
+
+            <div class="arena">
+                <div class="fighter">
+                    <h3>You</h3>
+                    <img id="playerImg" src="rock.png" alt="Player Choice">
+                </div>
+                <div class="vs-badge">VS</div>
+                <div class="fighter">
+                    <h3>Computer</h3>
+                    <img id="computerImg" src="rock.png" alt="Computer Choice">
+                </div>
+            </div>
+        </section>
+
+        <!-- Result & Scoreboard Section -->
+        <section class="card result-section">
+            <p id="result">Make your move to begin!</p>
+            <div class="scoreboard">
+                <span>Wins: <strong id="wins">0</strong></span>
+                <span>Losses: <strong id="losses">0</strong></span>
+                <span>Draws: <strong id="draws">0</strong></span>
+            </div>
+        </section>
+
+        <!-- History Section: Table and control buttons -->
+        <section class="card history-section">
+            <h2>Match History</h2>
+            <table id="history">
+                <thead>
+                    <tr>
+                        <th>Round</th>
+                        <th>You</th>
+                        <th>Computer</th>
+                        <th>Result</th>
+                    </tr>
+                </thead>
+                <tbody id="historyBody">
+                    <!-- Rows will be added dynamically via JavaScript -->
+                </tbody>
+            </table>
+
+            <div class="controls">
+                <button onclick="showSummary()">Show Summary</button>
+                <button class="btn-reset" onclick="resetGame()">Reset</button>
+            </div>
+            <p id="summaryText"></p>
+        </section>
+    </main>
+
+    <!-- Footer Section: Start timestamp and copyright -->
+    <footer>
+        <p id="startTime"></p>
+        <p>&copy; 2026 Computer Science Club</p>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="game.js"></script>
+</body>
+</html>

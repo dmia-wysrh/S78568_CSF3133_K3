@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spirited Quiz — Studio Ghibli Edition</title>
+    <!-- Link external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header introducing the quiz -->
+    <header class="site-header">
+        <h1>🌿 Spirited Trivia Quiz</h1>
+        <p>Test your knowledge across cozy Ghibli worlds and web basics before the clock runs out!</p>
+        <button type="button" id="startBtn" onclick="startQuiz()">Start Quiz</button>
+    </header>
+
+    <main class="quiz-wrapper">
+        <!-- Section displaying question, answer options, and countdown timer -->
+        <section class="card question-section" aria-live="polite">
+            <div class="meta-bar">
+                <span id="questionProgress">Question 0 of 0</span>
+                <span id="timer" class="timer-badge">Time: 15s</span>
+            </div>
+
+            <h2 id="questionText">Click "Start Quiz" to begin your journey!</h2>
+            <div id="optionsContainer" class="options-list"></div>
+        </section>
+
+        <!-- Section showing real-time feedback after answering or timing out -->
+        <section class="card feedback-section">
+            <p id="feedback" class="feedback-text">Waiting for your answer...</p>
+        </section>
+
+        <!-- Navigation and submit controls -->
+        <section class="controls-section">
+            <button type="button" id="submitBtn" onclick="checkAnswer()" disabled>Submit Answer</button>
+            <button type="button" id="nextBtn" onclick="nextQuestion()" disabled>Next Question</button>
+        </section>
+    </main>
+
+    <!-- Footer displaying final score after completing the quiz -->
+    <footer class="site-footer">
+        <p id="scoreDisplay">Score: 0 / 0</p>
+        <p class="copyright">&copy; 2026 Lab Exercise 6 — Quiz Application</p>
+    </footer>
+
+    <!-- Link external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

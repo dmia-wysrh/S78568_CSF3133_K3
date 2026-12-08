@@ -1,0 +1,121 @@
+/* Studio Ghibli Inspired Soft Parchment & Meadow Palette */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f1ea;
+    color: #3d4035;
+    margin: 0;
+    padding: 30px 16px;
+}
+
+.container {
+    max-width: 520px;
+    margin: 0 auto;
+    background-color: #fdfbf7;
+    border: 1px solid #dcd5c7;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 6px 16px rgba(61, 64, 53, 0.08);
+}
+
+h2 {
+    color: #4f6d57;
+    margin-top: 0;
+    border-bottom: 2px solid #d5e0d7;
+    padding-bottom: 10px;
+}
+
+/* Form Layout & Inputs */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: 600;
+    color: #4a5244;
+}
+
+input[type="text"] {
+    padding: 10px 12px;
+    border: 2px solid #c5bda9;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #ffffff;
+}
+
+.button-group {
+    margin-top: 8px;
+    display: flex;
+    gap: 10px;
+}
+
+/* Button Styling & Hover Effects */
+button {
+    padding: 10px 16px;
+    background-color: #6a8d73;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+button:hover {
+    background-color: #4f6d57;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: #7ea8be;
+}
+
+.btn-secondary:hover {
+    background-color: #5e89a0;
+}
+
+/* Output Result & Timestamp Styling */
+.output-box {
+    margin: 18px 0;
+    padding: 12px;
+    background-color: #f6f3eb;
+    border-radius: 10px;
+    min-height: 48px;
+}
+
+#result {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0 0 6px 0;
+}
+
+#checkedTime {
+    font-size: 0.9rem;
+    color: #5b7c67;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Grade Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+th, td {
+    border: 1px solid #cfc7b8;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #5b7c67;
+    color: #fdfbf7;
+}
+
+tr:nth-child(even) {
+    background-color: #f6f3eb;
+}
