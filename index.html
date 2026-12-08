@@ -4,131 +4,387 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>S78568 CSF3133 Portfolio</title>
+    <style>
+        /* Studio Ghibli inspired palette: warm parchment, sage leaf, sky breeze, terracotta */
+        :root {
+            --bg-parchment: #f4f0e6;
+            --card-surface: #fdfbf6;
+            --ink-primary: #2e3a31;
+            --ink-muted: #5c6a5f;
+            --sage-main: #5a7d65;
+            --sage-dark: #415d49;
+            --sage-tint: #eef4ef;
+            --sky-accent: #6f9ab0;
+            --terracotta: #c47860;
+            --border-warm: #dcd4c3;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-parchment);
+            color: var(--ink-primary);
+            line-height: 1.6;
+        }
+
+        /* Header Banner */
+        .portfolio-header {
+            background: linear-gradient(135deg, var(--sage-main), var(--sky-accent));
+            color: #ffffff;
+            padding: 36px 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--sage-dark);
+        }
+
+        .portfolio-header h1 {
+            margin: 0 0 8px;
+            font-size: 2rem;
+            letter-spacing: 0.4px;
+        }
+
+        .portfolio-header p {
+            margin: 0 auto;
+            max-width: 640px;
+            font-size: 1rem;
+            opacity: 0.96;
+        }
+
+        /* Quick Lab Jump Bar */
+        .quick-nav {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background-color: rgba(253, 251, 246, 0.95);
+            border-bottom: 1px solid var(--border-warm);
+            padding: 10px 16px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .quick-nav a {
+            text-decoration: none;
+            color: var(--sage-dark);
+            background-color: var(--sage-tint);
+            border: 1px solid #c8d8cb;
+            padding: 5px 12px;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .quick-nav a:hover {
+            background-color: var(--sage-main);
+            color: #ffffff;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 960px;
+            margin: 28px auto 48px;
+            padding: 0 18px;
+        }
+
+        /* Lab Card */
+        .lab-card {
+            background-color: var(--card-surface);
+            border: 1px solid var(--border-warm);
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 6px 16px rgba(46, 58, 49, 0.06);
+        }
+
+        .lab-card h2 {
+            margin: 0 0 16px;
+            padding-bottom: 10px;
+            color: var(--sage-dark);
+            border-bottom: 2px solid var(--sage-tint);
+            font-size: 1.45rem;
+        }
+
+        /* Sub-groups inside each Lab */
+        .groups-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+        }
+
+        .sub-box {
+            background-color: #faf7f0;
+            border: 1px solid #e6dfd1;
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+        .sub-box h3 {
+            margin: 0 0 10px;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--sky-accent);
+        }
+
+        .sub-box ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .sub-box li {
+            margin-bottom: 7px;
+        }
+
+        .sub-box li:last-child {
+            margin-bottom: 0;
+        }
+
+        .sub-box a {
+            color: var(--ink-primary);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px dotted var(--sage-main);
+            transition: color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .sub-box a:hover {
+            color: var(--terracotta);
+            border-bottom-color: var(--terracotta);
+        }
+
+        /* Footer */
+        .portfolio-footer {
+            text-align: center;
+            padding: 20px 16px;
+            color: var(--ink-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border-warm);
+            background-color: #ece6d8;
+        }
+    </style>
 </head>
 <body>
-    <h1>S78568_CSF3133_K3 - Lab Portfolio</h1>
-    <p>This is my Lab Submission and Validator Screenshots:</p>
-    
-    <hr>
 
-    <!-- Lab 1 Section -->
-    <h2>Lab 1</h2>
-    <p>Lab Submission:</p>
-    <ul>
-        <li><a href="Lab1/Lab1_ExerA.html" target="_blank">Lab 1 Exercise A</a></li>
-        <li><a href="Lab1/Lab1_ExerB.html" target="_blank">Lab 1 Exercise B</a></li>
-        <li><a href="Lab1/contact.html" target="_blank">Contact Page</a></li>
-    </ul>
-    
-    <p>Wonderbuuk Exercise</p>
-    <ul>
-        <li><a href="Lab1/PersonalWebpage.html" target="_blank">Personal Webpage</a></li>
-    </ul>
+    <header class="portfolio-header">
+        <h1>S78568_CSF3133_K3 — Lab Portfolio</h1>
+        <p>Lab Submissions, Wonderbuuk Exercises, and Validation / Test Screenshots</p>
+    </header>
 
-    <p>Validator Screenshots:</p>
-    <ul>
-        <li><a href="Lab1/Lab1_ExerA.png" target="_blank">View Lab1_ExerA Validation Screenshot</a></li>
-        <li><a href="Lab1/Lab1_ExerB.png" target="_blank">View Lab1_ExerB Validation Screenshot</a></li>
-        <li><a href="Lab1/Contact.png" target="_blank">View Contact Validation Screenshot</a></li>
-        <li><a href="Lab1/PersonalWebPage.png" target="_blank">View Personal Webpage Validation Screenshot</a></li>
-    </ul>
+    <nav class="quick-nav" aria-label="Jump to lab section">
+        <a href="#lab1">Lab 1</a>
+        <a href="#lab2">Lab 2</a>
+        <a href="#lab3">Lab 3</a>
+        <a href="#lab4">Lab 4</a>
+        <a href="#lab5">Lab 5</a>
+        <a href="#lab6">Lab 6</a>
+    </nav>
 
-    <hr>
+    <main class="container">
 
-    <!-- Lab 2 Section -->
-    <h2>Lab 2</h2>
-    <p>Lab Submission:</p>
-    <ul>
-        <li><a href="Lab2/Lab2_ExerA.html" target="_blank">Lab 2 Exercise A</a></li>
-        <li><a href="Lab2/Lab2_ExerB.html" target="_blank">Lab 2 Exercise B</a></li>
-    </ul>
+        <!-- Lab 1 Section -->
+        <section id="lab1" class="lab-card">
+            <h2>Lab 1</h2>
+            <div class="groups-grid">
+                <div class="sub-box">
+                    <h3>Lab Submission</h3>
+                    <ul>
+                        <li><a href="Lab1/Lab1_ExerA.html" target="_blank">Lab 1 Exercise A</a></li>
+                        <li><a href="Lab1/Lab1_ExerB.html" target="_blank">Lab 1 Exercise B</a></li>
+                        <li><a href="Lab1/contact.html" target="_blank">Contact Page</a></li>
+                    </ul>
+                </div>
+                <div class="sub-box">
+                    <h3>Wonderbuuk Exercise</h3>
+                    <ul>
+                        <li><a href="Lab1/PersonalWebpage.html" target="_blank">Personal Webpage</a></li>
+                    </ul>
+                </div>
+                <div class="sub-box">
+                    <h3>Validator Screenshots</h3>
+                    <ul>
+                        <li><a href="Lab1/Lab1_ExerA.png" target="_blank">View Lab1_ExerA Validation Screenshot</a></li>
+                        <li><a href="Lab1/Lab1_ExerB.png" target="_blank">View Lab1_ExerB Validation Screenshot</a></li>
+                        <li><a href="Lab1/Contact.png" target="_blank">View Contact Validation Screenshot</a></li>
+                        <li><a href="Lab1/PersonalWebPage.png" target="_blank">View Personal Webpage Validation Screenshot</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-    <p>Wonderbuuk Exercise</p>
-    <ul>
-        <li><a href="Lab2/PersonalProfilePage.html" target="_blank">Personal Profile Page</a></li>
-    </ul>
+        <!-- Lab 2 Section -->
+        <section id="lab2" class="lab-card">
+            <h2>Lab 2</h2>
+            <div class="groups-grid">
+                <div class="sub-box">
+                    <h3>Lab Submission</h3>
+                    <ul>
+                        <li><a href="Lab2/Lab2_ExerA.html" target="_blank">Lab 2 Exercise A</a></li>
+                        <li><a href="Lab2/Lab2_ExerB.html" target="_blank">Lab 2 Exercise B</a></li>
+                    </ul>
+                </div>
+                <div class="sub-box">
+                    <h3>Wonderbuuk Exercise</h3>
+                    <ul>
+                        <li><a href="Lab2/PersonalProfilePage.html" target="_blank">Personal Profile Page</a></li>
+                    </ul>
+                </div>
+                <div class="sub-box">
+                    <h3>Validator Screenshots</h3>
+                    <ul>
+                        <li><a href="Lab2/Lab2_ExerA.png" target="_blank">View Lab2_ExerA Validation Screenshot</a></li>
+                        <li><a href="Lab2/Lab2_ExerB.png" target="_blank">View Lab2_ExerB Validation Screenshot</a></li>
+                        <li><a href="Lab2/PersonalProfilePage.png" target="_blank">View Personal Profile Page Validation Screenshot</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-    <p>Validator Screenshots:</p>
-    <ul>
-        <li><a href="Lab2/Lab2_ExerA.png" target="_blank">View Lab2_ExerA Validation Screenshot</a></li>
-        <li><a href="Lab2/Lab2_ExerB.png" target="_blank">View Lab2_ExerB Validation Screenshot</a></li>
-        <li><a href="Lab2/PersonalProfilePage.png" target="_blank">View Personal Profile Page Validation Screenshot</a></li>
-    </ul>
+        <!-- Lab 3 Section -->
+        <section id="lab3" class="lab-card">
+            <h2>Lab 3</h2>
+            <div class="groups-grid">
+                <div class="sub-box">
+                    <h3>Lab Submission</h3>
+                    <ul>
+                        <li><a href="Lab3/Lab3_ExerA.html" target="_blank">Lab 3 Exercise A</a></li>
+                        <li><a href="Lab3/Lab3_ExerB.html" target="_blank">Lab 3 Exercise B</a></li>
+                    </ul>
+                </div>
+                <div class="sub-box">
+                    <h3>Wonderbuuk Exercise</h3>
+                    <ul>
+                        <li><a href="Lab3/InteractiveContactForm.html" target="_blank">Interactive Contact Form</a></li>
+                    </ul>
+                </div>
+                <div class="sub-box">
+                    <h3>Validator Screenshots</h3>
+                    <ul>
+                        <li><a href="Lab3/Lab3_ExerA.png" target="_blank">View Lab3_ExerA Validation Screenshot</a></li>
+                        <li><a href="Lab3/Lab3_ExerB.png" target="_blank">View Lab3_ExerB Validation Screenshot</a></li>
+                        <li><a href="Lab3/InteractiveContactForm.png" target="_blank">View Interactive Contact Form Validation Screenshot</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-    <hr>
+        <!-- Lab 4 Section -->
+        <section id="lab4" class="lab-card">
+            <h2>Lab 4</h2>
+            <div class="groups-grid">
+                <div class="sub-box">
+                    <h3>Lab Submission</h3>
+                    <ul>
+                        <li><a href="Lab4/Lab4_ExerA.html" target="_blank">Lab 4 Exercise A</a></li>
+                        <li><a href="Lab4/Lab4_ExerB.html" target="_blank">Lab 4 Exercise B</a></li>
+                        <li><a href="Lab4/style.css" target="_blank">style for Exercise A</a></li>
+                        <li><a href="Lab4/cafe.css" target="_blank">cafe for Exercise B</a></li>
+                    </ul>
+                </div>
+                <div class="sub-box">
+                    <h3>Wonderbuuk Exercise</h3>
+                    <ul>
+                        <li><a href="Lab4/Lab4.html" target="_blank">Ghibli Style Responsive Webpage</a></li>
+                    </ul>
+                </div>
+                <div class="sub-box">
+                    <h3>Validator Screenshots</h3>
+                    <ul>
+                        <li><a href="Lab4/Lab4_ExerA.png" target="_blank">View Lab4_ExerA Validation Screenshot</a></li>
+                        <li><a href="Lab4/Lab4_ExerB.png" target="_blank">View Lab4_ExerB Validation Screenshot</a></li>
+                        <li><a href="Lab4/style(valid).png" target="_blank">View style Validation Screenshot</a></li>
+                        <li><a href="Lab4/cafe(valid).png" target="_blank">View cafe Validation Screenshot</a></li>
+                        <li><a href="Lab4/Lab4(html valid).png" target="_blank">View Ghibli Style Responsive Webpage Nu Screenshot</a></li>
+                        <li><a href="Lab4/Lab4(css valid).png" target="_blank">View Ghibli Style Responsive Webpage W3C Screenshot</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-    <!-- Lab 3 Section -->
-    <h2>Lab 3</h2>
-    <p>Lab Submission:</p>
-    <ul>
-        <li><a href="Lab3/Lab3_ExerA.html" target="_blank">Lab 3 Exercise A</a></li>
-        <li><a href="Lab3/Lab3_ExerB.html" target="_blank">Lab 3 Exercise B</a></li>
-    </ul>
+        <!-- Lab 5 Section -->
+        <section id="lab5" class="lab-card">
+            <h2>Lab 5</h2>
+            <div class="groups-grid">
+                <div class="sub-box">
+                    <h3>Lab Submission</h3>
+                    <ul>
+                        <li><a href="Lab5/food.html" target="_blank">food</a></li>
+                        <li><a href="Lab5/shop.html" target="_blank">shop</a></li>
+                        <li><a href="Lab5/food.css" target="_blank">css file food</a></li>
+                        <li><a href="Lab5/shop.css" target="_blank">css file shop</a></li>
+                    </ul>
+                </div>
+                <div class="sub-box">
+                    <h3>Wonderbuuk Exercise</h3>
+                    <ul>
+                        <li><a href="Lab5/umt.html" target="_blank">umt</a></li>
+                        <li><a href="Lab5/umt.css" target="_blank">css file for umt</a></li>
+                    </ul>
+                </div>
+                <div class="sub-box">
+                    <h3>Validator Screenshots</h3>
+                    <ul>
+                        <li><a href="Lab5/food.html(valid).png" target="_blank">View food.html Validation Screenshot</a></li>
+                        <li><a href="Lab5/food.css(valid).png" target="_blank">View food.css Validation Screenshot</a></li>
+                        <li><a href="Lab5/shop.html(valid).png" target="_blank">View shop.html Validation Screenshot</a></li>
+                        <li><a href="Lab5/shop.css(valid).png" target="_blank">View shop.css Validation Screenshot</a></li>
+                        <li><a href="Lab5/umt.html(valid).png" target="_blank">View umt.html Validation Screenshot</a></li>
+                        <li><a href="Lab5/umt.css(valid).png" target="_blank">View umt.css Validation Screenshot</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-    <p>Wonderbuuk Exercise</p>
-    <ul>
-        <li><a href="Lab3/InteractiveContactForm.html" target="_blank">Interactive Contact Form</a></li>
-    </ul>
+        <!-- Lab 6 Section -->
+        <section id="lab6" class="lab-card">
+            <h2>Lab 6</h2>
+            <div class="groups-grid">
+                <div class="sub-box">
+                    <h3>Lab Submission</h3>
+                    <ul>
+                        <li><a href="Lab6/Lab6ExerA.html" target="_blank">Lab6ExerA (Rock, Paper, Scissors)</a></li>
+                        <li><a href="Lab6/style.css" target="_blank">style.css (Problem A)</a></li>
+                        <li><a href="Lab6/game.js" target="_blank">game.js (Problem A)</a></li>
+                        <li><a href="Lab6/problem B/grade.html" target="_blank">Problem B — grade.html</a></li>
+                        <li><a href="Lab6/problem B/grade.js" target="_blank">Problem B — grade.js</a></li>
+                        <li><a href="Lab6/problem B/style.css" target="_blank">Problem B — style.css</a></li>
+                    </ul>
+                </div>
+                <div class="sub-box">
+                    <h3>Wonderbuuk Exercise</h3>
+                    <ul>
+                        <li><a href="Lab6/LabExer6(wonderbuuk)/LabExer6.html" target="_blank">LabExer6 (Quiz Application)</a></li>
+                        <li><a href="Lab6/LabExer6(wonderbuuk)/script.js" target="_blank">script.js (Wonderbuuk Quiz)</a></li>
+                        <li><a href="Lab6/LabExer6(wonderbuuk)/style.css" target="_blank">style.css (Wonderbuuk Quiz)</a></li>
+                    </ul>
+                </div>
+                <div class="sub-box">
+                    <h3>Test &amp; Run Screenshots</h3>
+                    <ul>
+                        <li><a href="Lab6/test 1.png" target="_blank">Problem A — test 1</a></li>
+                        <li><a href="Lab6/test 2.png" target="_blank">Problem A — test 2</a></li>
+                        <li><a href="Lab6/test 3.png" target="_blank">Problem A — test 3</a></li>
+                        <li><a href="Lab6/test 4.png" target="_blank">Problem A — test 4</a></li>
+                        <li><a href="Lab6/problem B/test 1.png" target="_blank">Problem B — test 1</a></li>
+                        <li><a href="Lab6/problem B/test 2.png" target="_blank">Problem B — test 2</a></li>
+                        <li><a href="Lab6/problem B/test 3.png" target="_blank">Problem B — test 3</a></li>
+                        <li><a href="Lab6/problem B/test 4.png" target="_blank">Problem B — test 4</a></li>
+                        <li><a href="Lab6/problem B/test 5.png" target="_blank">Problem B — test 5</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-    <p>Validator Screenshots:</p>
-    <ul>
-        <li><a href="Lab3/Lab3_ExerA.png" target="_blank">View Lab3_ExerA Validation Screenshot</a></li>
-        <li><a href="Lab3/Lab3_ExerB.png" target="_blank">View Lab3_ExerB Validation Screenshot</a></li>
-        <li><a href="Lab3/InteractiveContactForm.png" target="_blank">View Interactive Contact Form Validation Screenshot</a></li>
-    </ul>
+    </main>
 
-    <hr>
+    <footer class="portfolio-footer">
+        <p>S78568_CSF3133_K3 &bull; Lab Portfolio</p>
+    </footer>
 
-    <!-- Lab 4 Section -->
-    <h2>Lab 4</h2>
-    <p>Lab Submission:</p>
-    <ul>
-        <li><a href="Lab4/Lab4_ExerA.html" target="_blank">Lab 4 Exercise A</a></li>
-        <li><a href="Lab4/Lab4_ExerB.html" target="_blank">Lab 4 Exercise B</a></li>
-        <li><a href="Lab4/style.css" target="_blank">style for Exercise A</a></li>
-        <li><a href="Lab4/cafe.css" target="_blank">cafe for Exercise B</a></li>
-    </ul>
-
-    <p>Wonderbuuk Exercise</p>
-    <ul>
-        <li><a href="Lab4/Lab4.html" target="_blank">Ghibli Style Responsive Webpage</a></li>
-    </ul>
-
-    <p>Validator Screenshots:</p>
-    <ul>
-        <li><a href="Lab4/Lab4_ExerA.png" target="_blank">View Lab4_ExerA Validation Screenshot</a></li>
-        <li><a href="Lab4/Lab4_ExerB.png" target="_blank">View Lab4_ExerB Validation Screenshot</a></li>
-        <li><a href="Lab4/style(valid).png" target="_blank">View style Validation Screenshot</a></li>
-        <li><a href="Lab4/cafe(valid).png" target="_blank">View cafe Validation Screenshot</a></li>
-        <li><a href="Lab4/Lab4(html valid).png" target="_blank">View Ghibli Style Responsive Webpage Nu Screenshot</a></li>
-        <li><a href="Lab4/Lab4(css valid).png" target="_blank">View Ghibli Style Responsive Webpage W3C Screenshot</a></li>
-    </ul>
-
-    <!-- Lab 5 Section -->
-    <h2>Lab 5</h2>
-    <p>Lab Submission:</p>
-    <ul>
-        <li><a href="Lab5/food.html" target="_blank">food</a></li>
-        <li><a href="Lab5/shop.html" target="_blank">shop</a></li>
-		<li><a href="Lab5/food.css" target="_blank">css file food</a></li>
-        <li><a href="Lab5/shop.css" target="_blank">css file shop</a></li>
-    </ul>
-
-    <p>Wonderbuuk Exercise</p>
-    <ul>
-        <li><a href="Lab5/umt.html" target="_blank">umt</a></li>
-		<li><a href="Lab5/umt.html" target="_blank">css file for umt</a></li>
-    </ul>
-
-    <p>Validator Screenshots:</p>
-    <ul>
-        <li><a href="Lab5/food.html(valid).png" target="_blank">View food.html Validation Screenshot</a></li>
-        <li><a href="Lab5/food.css(valid).png" target="_blank">View food.css Validation Screenshot</a></li>
-        <li><a href="Lab5/shop.html(valid).png" target="_blank">View shop.html Validation Screenshot</a></li>
-        <li><a href="Lab5/shop.css(valid).png" target="_blank">View shop.css Validation Screenshot</a></li>
-		<li><a href="Lab5/umt.html(valid).png" target="_blank">View umt.html Validation Screenshot</a></li>
-        <li><a href="Lab5/umt.css(valid).png" target="_blank">View umt.css Validation Screenshot</a></li>
-    </ul>
-    
 </body>
 </html>
